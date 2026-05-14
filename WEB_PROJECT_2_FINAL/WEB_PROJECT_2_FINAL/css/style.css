@@ -1,0 +1,1132 @@
+/* Globetrotter Travel Agency - Premium Styles */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+:root {
+    --primary-color: #0A192F;
+    /* Deep Navy */
+    --secondary-color: #FFB703;
+    /* Gold/Orange Accent */
+    --accent-color: #FB8500;
+    --text-dark: #333333;
+    --text-light: #F8F9FA;
+    --bg-light: #F8F9FA;
+    --bg-white: #FFFFFF;
+    --transition-speed: 0.3s;
+    --shadow-sm: 0 4px 6px rgba(0, 0, 0, 0.05);
+    --shadow-md: 0 10px 20px rgba(0, 0, 0, 0.1);
+    --shadow-lg: 0 20px 40px rgba(0, 0, 0, 0.15);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+/*if change cursor then right in body cursor:poiner*/
+body {
+    font-family: 'Poppins', sans-serif;
+    color: var(--text-dark);
+    background-color: var(--bg-light);
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+    transition: color var(--transition-speed);
+}
+
+ul {
+    list-style: none;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* Typography */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+h1 {
+    font-size: clamp(2.5rem, 5vw, 4rem);
+}
+
+h2 {
+    font-size: clamp(2rem, 4vw, 3rem);
+    margin-bottom: 1rem;
+    color: var(--primary-color);
+}
+
+h3 {
+    font-size: 1.5rem;
+    margin-bottom: 0.5rem;
+}
+
+.section-subtitle {
+    color: var(--secondary-color);
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    display: block;
+    margin-bottom: 0.5rem;
+}
+
+.text-center {
+    text-align: center;
+}
+
+/* Buttons */
+.btn {
+    display: inline-block;
+    padding: 0.8rem 2rem;
+    border-radius: 50px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all var(--transition-speed);
+    border: none;
+    outline: none;
+}
+/*explore destination button*/
+.btn-primary {
+    background: linear-gradient(135deg, var(--secondary-color), var(--accent-color));
+    color: var(--primary-color);
+    box-shadow: 0 4px 15px rgba(251, 133, 0, 0.3);
+}
+
+.btn-primary:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(251, 133, 0, 0.4);
+    color: var(--primary-color);
+}
+/*view gallery*/
+.btn-outline {
+    border: 2px solid var(--secondary-color);
+    color: var(--secondary-color);
+    background: transparent;
+}
+
+.btn-outline:hover {
+    background: var(--secondary-color);
+    color: var(--primary-color);
+}
+
+/* Header & Navigation */
+header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+    transition: all var(--transition-speed);
+    padding: 1.5rem 5%;
+}
+
+header.scrolled {
+    background: rgba(10, 25, 47, 0.95);
+    backdrop-filter: blur(10px);
+    padding: 1rem 5%;
+    box-shadow: var(--shadow-sm);
+}
+nav {
+    display: flex;
+    /*for left flex start for right flex end*/
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+/*for global clr*/
+.logo {
+    font-size: 1.8rem;
+    font-weight: 800;
+    color: var(--text-light);
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+/*for totter clr change*/
+.logo span {
+    color: var(--secondary-color);
+}
+/*its a full container of navbar for left right use auto instead flex*/
+.nav-links {
+    display: flex;
+    /*its for spacing left right*/
+    gap: 2rem;
+}
+/* its a home destination bar*/
+.nav-links a {
+    color: var(--text-light);
+    font-weight: 500;
+    position: relative;
+}
+
+.nav-links a::after {
+    content: '';
+    position: absolute;
+    bottom: -5px;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background: var(--secondary-color);
+    transition: width var(--transition-speed);
+}
+
+.nav-links a:hover::after,
+.nav-links a.active::after {
+    width: 100%;
+}
+
+.menu-toggle {
+    display: none;
+    flex-direction: column;
+    gap: 5px;
+    cursor: pointer;
+}
+
+.menu-toggle span {
+    display: block;
+    width: 25px;
+    height: 3px;
+    background-color: var(--text-light);
+    transition: all 0.3s;
+}
+
+/* Sections */
+section {
+    padding: 5rem 5%;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+/* Hero Section */
+.hero {
+    height: 100vh;
+    min-height: 600px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    padding: 0 5%;
+    text-align: center;
+    color: var(--text-light);
+    overflow: hidden;
+    max-width: 100%;
+}
+
+.hero-bg {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -2;
+    animation: zoomIn 20s infinite alternate;
+}
+
+.hero-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(to bottom, rgba(10, 25, 47, 0.7), rgba(10, 25, 47, 0.3));
+    z-index: -1;
+}
+
+.hero-content {
+    max-width: 800px;
+    z-index: 1;
+}
+
+.hero h1 {
+    margin-bottom: 1.5rem;
+    animation: fadeInUp 1s ease both;
+}
+
+.hero p {
+    font-size: 1.2rem;
+    margin-bottom: 2rem;
+    animation: fadeInUp 1s ease 0.3s both;
+}
+
+.hero .btn {
+    animation: fadeInUp 1s ease 0.6s both;
+}
+
+/* Search Bar in Hero */
+.search-container {
+    background: var(--bg-white);
+    padding: 1rem;
+    border-radius: 50px;
+    display: flex;
+    gap: 1rem;
+    margin-top: 3rem;
+    animation: fadeInUp 1s ease 0.9s both;
+    box-shadow: var(--shadow-lg);
+}
+
+.search-input {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    padding: 0 1rem;
+    border-right: 1px solid #eee;
+}
+
+.search-input:last-child {
+    border-right: none;
+}
+
+.search-input input,
+.search-input select {
+    border: none;
+    outline: none;
+    width: 100%;
+    padding: 0.5rem;
+    font-family: inherit;
+    color: var(--text-dark);
+}
+
+/* Cards Grid */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    margin-top: 3rem;
+}
+
+/* Destination Cards */
+.dest-card {
+    border-radius: 20px;
+    overflow: hidden;
+    position: relative;
+    box-shadow: var(--shadow-md);
+    cursor: pointer;
+    background: var(--bg-white);
+    transition: all var(--transition-speed);
+}
+
+.dest-card:hover {
+    transform: translateY(-10px);
+    box-shadow: var(--shadow-lg);
+}
+
+.dest-img-wrapper {
+    position: relative;
+    height: 250px;
+    overflow: hidden;
+}
+
+.dest-img-wrapper img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+/*.dest-card:hover .dest-img-wrapper img {
+    transform: scale(1.1);
+}*/
+
+.dest-rating {
+    position: absolute;
+    top: 1rem;
+    right: 1rem;
+    background: rgba(255, 255, 255, 0.9);
+    padding: 0.3rem 0.8rem;
+    border-radius: 50px;
+    font-weight: 600;
+    color: var(--primary-color);
+    display: flex;
+    align-items: center;
+    gap: 0.3rem;
+}
+
+.dest-rating i {
+    color: var(--secondary-color);
+}
+
+.dest-info {
+    padding: 1.5rem;
+}
+
+.dest-info h3 {
+    margin-bottom: 0.5rem;
+    color: var(--primary-color);
+}
+
+.dest-info p {
+    color: #666;
+    font-size: 0.9rem;
+    margin-bottom: 1rem;
+}
+
+/* Package Cards */
+.package-card {
+    background: var(--bg-white);
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: var(--shadow-md);
+    transition: all var(--transition-speed);
+    position: relative;
+}
+
+.package-card:hover {
+    transform: translateY(-10px);
+    box-shadow: var(--shadow-lg);
+}
+
+.package-img {
+    height: 200px;
+    position: relative;
+}
+
+.package-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.package-price {
+    position: absolute;
+    bottom: -20px;
+    right: 20px;
+    background: var(--secondary-color);
+    color: var(--primary-color);
+    padding: 0.5rem 1.5rem;
+    border-radius: 50px;
+    font-weight: 700;
+    font-size: 1.2rem;
+    box-shadow: var(--shadow-sm);
+}
+
+.package-content {
+    padding: 2.5rem 1.5rem 1.5rem;
+}
+/* is a in pakage page 5 days 2person set k lyeee*/
+.package-meta {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 1rem;
+    font-size: 0.9rem;
+    color: #666;
+}
+
+.package-meta span {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.package-content h3 {
+    color: var(--primary-color);
+}
+/*yee jo icons show hoee haaa plane camera wale ewo haa*/
+.package-features {
+    display: flex;
+    gap: 1rem;
+    margin: 1rem 0;
+    color: #888;
+}
+
+.package-features i {
+    font-size: 1.2rem;
+}
+
+/* Page Headers (for non-home pages) */
+.page-header-pkgs {
+    height: 40vh;
+    min-height: 300px;
+    background: var(--primary-color);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: var(--text-light);
+    padding-top: 80px;
+    position: relative;
+}
+/*pakage change background*/
+.page-header-pkgs::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: url('https://premiotravels.com/wp-content/uploads/2019/01/Deal-of-6-Countries-Holiday-Travel-and-Tour-Packages-1.jpg') center/cover;
+
+}
+
+.page-header-pkgs h1 {
+    position: relative;
+    z-index: 1;
+}
+
+/* Page Headers (for non-home pages) */
+.page-header {
+    height: 40vh;
+    min-height: 300px;
+    background: var(--primary-color);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: var(--text-light);
+    padding-top: 80px;
+    position: relative;
+}
+
+.page-header::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: url('https://assets.discover-the-world.com/tr:w-1440,h-900/production/app/uploads/2024/10/canada-hiker-at-epic-viewpoint-alberta-dc.jpg') center/cover;
+
+    /* opacity: 0.2;*/
+}
+
+.page-header h1 {
+    position: relative;
+    z-index: 1;
+}
+
+/* Destination Gallery Filters */
+.gallery-filters {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+    margin-bottom: 2rem;
+}
+/*counrty butoon*/
+.filter-btn {
+    padding: 0.5rem 1.5rem;
+    border-radius: 50px;
+    border: 2px solid var(--primary-color);
+    background: transparent;
+    color: var(--primary-color);
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.filter-btn.active,
+.filter-btn:hover {
+    background: var(--primary-color);
+    color: var(--text-light);
+}
+
+/* Gallery Grid */
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 1.5rem;
+}
+/*card of destinations*/
+.gallery-item {
+    border-radius: 15px;
+    overflow: hidden;
+    position: relative;
+    height: 300px;
+    cursor: pointer;
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease, opacity 0.5s ease;
+    position: relative;
+    z-index: 2;
+    /* Image starts on top */
+}
+/*text button of destination cards*/
+.gallery-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(to top, rgba(10, 25, 47, 0.9), transparent);
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    padding: 1.5rem;
+    color: var(--text-light);
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    z-index: 3;
+    /* Overlay stays on top of everything */
+}
+
+.gallery-item:hover img {
+    transform: scale(1.1);
+    opacity: 1;
+}
+
+.gallery-item:hover .gallery-overlay {
+    opacity: 1;
+}
+
+/* Video Hover Effect */
+.hover-video {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 1;
+    /* Always opaque so it's ready behind the image */
+    z-index: 1;
+    /* Video stays strictly behind the image */
+}
+
+.gallery-item.video-playing .hover-video {
+    opacity: 1;
+}
+
+.gallery-item.video-playing img {
+    opacity: 1;
+}
+
+/* Footer */
+footer {
+    background: var(--primary-color);
+    color: var(--text-light);
+    padding: 5rem 5% 2rem;
+}
+
+.footer-content {
+    max-width: 1400px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 3rem;
+    margin-bottom: 3rem;
+}
+
+.footer-col h3 {
+    color: var(--secondary-color);
+    margin-bottom: 1.5rem;
+}
+
+.explore-btn {
+    display: inline-block;
+    padding: 6px 12px;
+    /* Balanced padding for medium size */
+    background-color: #0f0f0f;
+    /* Orange background */
+    color: #ffffff;
+    border-radius: 50px;
+    font-size: 1rem;
+    width: 150px;
+    /* Clear, readable text size */
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    border: 2px solid #e2d1c5;
+    margin-top: 10px;
+    box-shadow: 0 4px 10px rgba(240, 236, 234, 0.3);
+    position: relative;
+    z-index: 10;
+}
+
+.explore-btn:hover {
+    background-color: transparent;
+    /* Transparent on hover */
+    color: #ffffff;
+    border-color: #ffffff;
+    /* White border on hover */
+    transform: translateY(-2px);
+    box-shadow: 0 6px 15px rgba(255, 255, 255, 0.2);
+}
+
+.footer-col p {
+    color: #ccc;
+    margin-bottom: 1rem;
+}
+
+.social-links {
+    display: flex;
+    gap: 1rem;
+}
+
+.social-links a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 50%;
+    color: var(--text-light);
+    transition: all 0.3s ease;
+}
+
+.social-links a:hover {
+    background: var(--secondary-color);
+    color: var(--primary-color);
+    transform: translateY(-3px);
+}
+
+.footer-links li {
+    margin-bottom: 0.8rem;
+}
+
+.footer-links a {
+    color: #ccc;
+}
+
+.footer-links a:hover {
+    color: var(--secondary-color);
+    padding-left: 5px;
+}
+
+.newsletter form {
+    display: flex;
+    margin-top: 1rem;
+}
+
+.newsletter input {
+    flex: 1;
+    padding: 0.8rem;
+    border: none;
+    border-radius: 5px 0 0 5px;
+    outline: none;
+}
+
+.newsletter button {
+    padding: 0.8rem 1.5rem;
+    background: var(--secondary-color);
+    color: var(--primary-color);
+    border: none;
+    border-radius: 0 5px 5px 0;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.footer-bottom {
+    text-align: center;
+    padding-top: 2rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    color: #888;
+}
+
+/* Animations */
+.hidden {
+    opacity: 0;
+    transform: translateY(50px);
+    transition: all 0.8s ease-out;
+}
+
+.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes zoomIn {
+    from {
+        transform: scale(1);
+    }
+
+    to {
+        transform: scale(1.1);
+    }
+}
+
+/* Responsive Design */
+@media (max-width: 992px) {
+    .search-container {
+        flex-direction: column;
+        border-radius: 20px;
+    }
+
+    .search-input {
+        border-right: none;
+        border-bottom: 1px solid #eee;
+        padding: 1rem 0;
+    }
+
+    .search-input:last-child {
+        border-bottom: none;
+    }
+
+    .hero h1 {
+        font-size: 3rem;
+    }
+}
+
+@media (max-width: 768px) {
+    .menu-toggle {
+        display: flex;
+        z-index: 1001;
+    }
+
+    .nav-links {
+        position: fixed;
+        top: 0;
+        right: -100%;
+        width: 80%;
+        max-width: 300px;
+        height: 100vh;
+        background: var(--primary-color);
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        transition: right 0.4s ease;
+        box-shadow: -5px 0 15px rgba(0, 0, 0, 0.5);
+    }
+
+    .nav-links.active {
+        right: 0;
+    }
+
+    .hero h1 {
+        font-size: 2.5rem;
+    }
+}
+
+/* --- Advanced WOW Features --- */
+
+/* 1. Custom Cursor (Desktop Only) */
+@media (pointer: fine) {
+
+    body,
+    a,
+    button,
+    .dest-card,
+    .package-card,
+    .gallery-item,
+    input,
+    select {
+        cursor: none;
+    }
+
+    .cursor-dot,
+    .cursor-outline {
+        position: fixed;
+        top: 0;
+        left: 0;
+        transform: translate(-50%, -50%);
+        border-radius: 50%;
+        z-index: 9999;
+        pointer-events: none;
+    }
+
+    .cursor-dot {
+        width: 8px;
+        height: 8px;
+        background-color: var(--secondary-color);
+        transition: opacity 0.2s;
+    }
+
+    .cursor-outline {
+        width: 40px;
+        height: 40px;
+        border: 2px solid rgba(255, 183, 3, 0.5);
+        transition: width 0.2s, height 0.2s, background-color 0.2s, border-color 0.2s;
+    }
+
+    /* Hover state for cursor */
+    .cursor-hover .cursor-outline {
+        width: 60px;
+        height: 60px;
+        background-color: rgba(255, 183, 3, 0.1);
+        border-color: transparent;
+    }
+}
+
+/* 2. Preloader */
+#preloader {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: var(--primary-color);
+    z-index: 10000;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    transition: transform 0.8s cubic-bezier(0.77, 0, 0.175, 1), opacity 0.8s ease;
+}
+
+.loader-logo {
+    font-size: 3rem;
+    font-weight: 800;
+    color: var(--text-light);
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    animation: pulse 2s infinite;
+}
+
+.loader-logo span {
+    color: var(--secondary-color);
+}
+
+.loader-logo i {
+    animation: spin 4s linear infinite;
+}
+
+.loader-bar-container {
+    width: 200px;
+    height: 4px;
+    background: rgba(255, 255, 255, 0.1);
+    margin-top: 2rem;
+    border-radius: 4px;
+    overflow: hidden;
+}
+
+.loader-bar {
+    height: 100%;
+    width: 0%;
+    background: var(--secondary-color);
+    animation: fillBar 1.5s ease forwards;
+}
+
+@keyframes spin {
+    100% {
+        transform: rotate(360deg);
+    }
+}
+
+@keyframes pulse {
+
+    0%,
+    100% {
+        opacity: 1;
+    }
+
+    50% {
+        opacity: 0.5;
+    }
+}
+
+@keyframes fillBar {
+    100% {
+        width: 100%;
+    }
+}
+
+body.loaded #preloader {
+    transform: translateY(-100%);
+    opacity: 0;
+    pointer-events: none;
+}
+
+/* 3. 3D Tilt Cards */
+.dest-card,
+.package-card {
+    transform-style: preserve-3d;
+    transform: perspective(1000px);
+    will-change: transform;
+}
+
+.dest-card .dest-img-wrapper,
+.dest-card .dest-info,
+.package-card .package-img,
+.package-card .package-content {
+    transform: translateZ(30px);
+    transition: transform 0.3s ease;
+}
+
+/* 4. Cinematic Text Reveal */
+.text-reveal-wrapper {
+    overflow: hidden;
+    display: inline-block;
+    vertical-align: top;
+}
+
+.text-reveal {
+    display: inline-block;
+    transform: translateY(100%);
+    transition: transform 1.2s cubic-bezier(0.19, 1, 0.22, 1);
+}
+
+.text-reveal.revealed {
+    transform: translateY(0);
+}
+
+/* Hero Parallax */
+.hero-bg {
+    will-change: transform;
+}
+
+/* --- Booking Page Styles --- */
+.booking-section {
+    padding: 5rem 5%;
+    background-color: var(--bg-light);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.booking-container {
+    background: var(--bg-white);
+    max-width: 900px;
+    width: 100%;
+    padding: 3rem;
+    border-radius: 20px;
+    box-shadow: var(--shadow-lg);
+    position: relative;
+    overflow: hidden;
+    z-index: 1;
+}
+
+.booking-container::before {
+    content: '';
+    position: absolute;
+    top: -50px;
+    right: -50px;
+    width: 200px;
+    height: 200px;
+    background: radial-gradient(circle, rgba(255, 183, 3, 0.2) 0%, rgba(255, 183, 3, 0) 70%);
+    border-radius: 50%;
+    z-index: -1;
+}
+
+.booking-header {
+    text-align: center;
+    margin-bottom: 3rem;
+}
+
+.booking-header h2 {
+    color: var(--primary-color);
+    font-size: 2.5rem;
+    margin-bottom: 0.5rem;
+}
+
+.booking-header p {
+    color: #666;
+    font-size: 1.1rem;
+}
+/*full page form booking*/
+.booking-form {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.form-row {
+    display: flex;
+    gap: 2rem;
+}
+/*ik eild grp*/
+.form-group {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.form-group.full-width {
+    width: 100%;
+}
+/*full name label*/
+.form-group label {
+    font-weight: 600;
+    color: var(--primary-color);
+    font-size: 0.95rem;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.form-group label i {
+    color: var(--secondary-color);
+}
+/*input box*/
+.form-control {
+    padding: 1rem 1.2rem;
+    border: 2px solid #e0e0e0;
+    border-radius: 10px;
+    font-family: 'Poppins', sans-serif;
+    font-size: 1rem;
+    color: var(--text-dark);
+    background: #fdfdfd;
+    transition: all var(--transition-speed);
+    outline: none;
+}
+
+.form-control:focus {
+    border-color: var(--secondary-color);
+    box-shadow: 0 0 0 4px rgba(255, 183, 3, 0.1);
+    background: var(--bg-white);
+}
+
+select.form-control {
+    appearance: none;
+    background-image: url("https://revenue-hub.com/wp-content/uploads/2017/07/travel-online-booking-2.jpg");
+    background-repeat: no-repeat;
+    background-position: right 1.2rem top 50%;
+    background-size: 0.8rem auto;
+}
+/*text k lyeee*/
+textarea.form-control {
+    resize: vertical;
+    min-height: 100px;
+}
+
+.submit-group {
+    margin-top: 1rem;
+    align-items: center;
+}
+/*button of confirn book*/
+.booking-submit {
+    padding: 1rem 3rem;
+    font-size: 1.1rem;
+    width: auto;
+    display: flex;
+    align-items: center;
+    gap: 0.8rem;
+}
+
+@media (max-width: 768px) {
+    .form-row {
+        flex-direction: column;
+        gap: 1.5rem;
+    }
+
+    .booking-container {
+        padding: 2rem 1.5rem;
+    }
+
+    .booking-header h2 {
+        font-size: 2rem;
+    }
+}

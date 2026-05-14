@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Your Trip | Globetrotter</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Header / Navigation -->
+    <header class="scrolled">
+        <nav>
+            <a href="index.html" class="logo">
+                <i class="fa-solid fa-earth-americas"></i> Globe<span>trotter</span>
+            </a>
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="destinations.html">Destinations</a>
+                <a href="packages.html">Packages</a>
+                <a href="booking.html" class="active">Booking</a>
+            </div>
+            <div class="menu-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Page Header -->
+    <div class="page-header booking"
+        style="background: url('https://images.unsplash.com/photo-1488085061387-422e29b40080?q=80&w=2062&auto=format&fit=crop') center/cover;">
+        <div class="hero-overlay"></div>
+        <div style="z-index: 1;">
+            <h1 class="hidden">Book Your Journey</h1>
+            <p class="hidden" style="transition-delay: 0.2s;">Secure your spot for the adventure of a lifetime.</p>
+        </div>
+    </div>
+
+    <!-- Booking Section -->
+    <section class="booking-section">
+        <div class="booking-container hidden">
+            <div class="booking-header">
+                <h2>Plan Your Dream Trip</h2>
+                <p>Fill out the form below and our travel experts will contact you shortly.</p>
+            </div>
+            <form id="booking-form" class="booking-form">
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="destination"><i class="fa-solid fa-location-dot"></i> Destination</label>
+                        <select id="destination" name="destination" class="form-control" required>
+                            <option value="" disabled selected>Select a destination</option>
+                            <option value="dubai">Dubai</option>
+                            <option value="france">France</option>
+                            <option value="turkey">Turkey</option>
+                            <option value="pakistan">Pakistan</option>
+                            <option value="europe">Europe Explorer</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="travelers"><i class="fa-solid fa-users"></i> Number of Travelers</label>
+                        <input type="number" id="travelers" name="travelers" class="form-control" min="1" max="20"
+                            placeholder="e.g. 2" required>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="startDate"><i class="fa-regular fa-calendar-check"></i> Check-in Date</label>
+                        <input type="date" id="startDate" name="startDate" class="form-control" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="endDate"><i class="fa-regular fa-calendar-xmark"></i> Check-out Date</label>
+                        <input type="date" id="endDate" name="endDate" class="form-control" required>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="fullName"><i class="fa-regular fa-user"></i> Full Name</label>
+                        <input type="text" id="fullName" name="fullName" class="form-control" placeholder="John Doe"
+                            required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email"><i class="fa-regular fa-envelope"></i> Email Address</label>
+                        <input type="email" id="email" name="email" class="form-control" placeholder="john@example.com"
+                            required>
+                    </div>
+                </div>
+
+                <div class="form-group full-width">
+                    <label for="requests"><i class="fa-regular fa-comment"></i> Special Requests (Optional)</label>
+                    <textarea id="requests" name="requests" class="form-control" rows="4"
+                        placeholder="Any special requirements, dietary preferences, or additional notes?"></textarea>
+                </div>
+
+                <div class="form-group full-width submit-group">
+                    <button type="submit" class="btn btn-primary booking-submit">Confirm Booking <i
+                            class="fa-solid fa-arrow-right"></i></button>
+                </div>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-col">
+                <a href="#" class="logo" style="margin-bottom: 1rem;">
+                    <i class="fa-solid fa-earth-americas"></i> Globe<span>trotter</span>
+                </a>
+                <p>Your premium travel partner for unforgettable journeys to the world's most beautiful destinations.
+                </p>
+                <div class="social-links">
+                    <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#"><i class="fa-brands fa-youtube"></i></a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h3>Quick Links</h3>
+                <ul class="footer-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="destinations.html">Destinations</a></li>
+                    <li><a href="packages.html">Packages</a></li>
+                    <li><a href="booking.html">Booking</a></li>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>Our Destinations</h3>
+                <ul class="footer-links">
+                    <li><a href="destinations.html">Dubai</a></li>
+                    <li><a href="destinations.html">France</a></li>
+                    <li><a href="destinations.html">Turkey</a></li>
+                    <li><a href="destinations.html">Pakistan</a></li>
+                    <li><a href="destinations.html">Europe Tour</a></li>
+                </ul>
+            </div>
+            <div class="footer-col newsletter">
+                <h3>Newsletter</h3>
+                <p>Subscribe for latest travel news and offers.</p>
+                <form onsubmit="event.preventDefault();">
+                    <input type="email" placeholder="Your email address" required>
+                    <button type="submit">Subscribe</button>
+                </form>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Globetrotter Travel Agency. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>

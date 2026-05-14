@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Globetrotter | Premium Travel Agency</title>
+    <link rel="stylesheet" href="css/style.css">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Header / Navigation -->
+    <header>
+        <nav>
+            <a href="index.html" class="logo">
+                <i class="fa-solid fa-earth-americas"></i> Globe<span>trotter</span>
+            </a>
+            <div class="nav-links">
+                <a href="index.html" class="active">Home</a>
+                <a href="destinations.html">Destinations</a>
+                <a href="packages.html">Packages</a>
+                <a href="booking.html">Booking</a>
+            </div>
+            <div class="menu-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <img src="https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?q=80&w=2070&auto=format&fit=crop"
+            alt="Beautiful Landscape" class="hero-bg">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1>Discover Your Next Great Adventure</h1>
+            <p>Explore the world's most beautiful destinations with our premium travel packages to Dubai, France,
+                Turkey, Pakistan, and across Europe.</p>
+            <a href="destinations.html" class="btn btn-primary">Explore Destinations</a>
+
+            <div class="search-container">
+                <div class="search-input">
+                    <i class="fa-solid fa-location-dot"></i>
+                    <select>
+                        <option value="">Where to?</option>
+                        <option value="dubai">Dubai</option>
+                        <option value="france">France</option>
+                        <option value="turkey">Turkey</option>
+                        <option value="pakistan">Pakistan</option>
+                        <option value="europe">Europe</option>
+                    </select>
+                </div>
+                <div class="search-input">
+                    <i class="fa-solid fa-calendar"></i>
+                    <input type="date">
+                </div>
+                <button class="btn btn-primary" style="border-radius: 50px;">Search</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Destinations -->
+    <section id="destinations">
+        <div class="text-center hidden">
+            <span class="section-subtitle">Top Locations</span>
+            <h2>Our Premium Destinations</h2>
+        </div>
+
+        <div class="grid">
+            <!-- Dubai -->
+            <div class="dest-card hidden">
+                <div class="dest-img-wrapper">
+                    <img src="https://img.freepik.com/premium-photo/metro-railway-glass-skyscrapers-dubai-traffic-street-dubai-museum-future-dubai-cityscape-skyline-urban-background_1045819-891.jpg?semt=ais_hybrid&w=740&q=80"
+                        alt="Dubai">
+                    <div class="dest-rating"><i class="fa-solid fa-star"></i> 4.9</div>
+                </div>
+                <div class="dest-info">
+                    <h3>Dubai</h3>
+                    <p>Experience the perfect blend of modern luxury and traditional charm.</p>
+                    <a href="destinations.html" class="btn btn-outline"
+                        style="padding: 0.5rem 1rem; font-size: 0.9rem;">View Gallery</a>
+                </div>
+            </div>
+
+            <!-- France -->
+            <div class="dest-card hidden">
+                <div class="dest-img-wrapper">
+                    <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?q=80&w=2073&auto=format&fit=crop"
+                        alt="France">
+                    <div class="dest-rating"><i class="fa-solid fa-star"></i> 4.8</div>
+                </div>
+                <div class="dest-info">
+                    <h3>France</h3>
+                    <p>Romance, art, and exquisite cuisine await in the heart of Europe.</p>
+                    <a href="destinations.html" class="btn btn-outline"
+                        style="padding: 0.5rem 1rem; font-size: 0.9rem;">View Gallery</a>
+                </div>
+            </div>
+
+            <!-- Turkey -->
+            <div class="dest-card hidden">
+                <div class="dest-img-wrapper">
+                    <img src="https://cdn.britannica.com/68/198168-050-16D23B84/Cove-port-coast-Black-Sea-Turkey-Amasra.jpg"
+                        alt="Turkey">
+                    <div class="dest-rating"><i class="fa-solid fa-star"></i> 4.7</div>
+                </div>
+                <div class="dest-info">
+                    <h3>Turkey</h3>
+                    <p>Where east meets west, explore stunning landscapes and rich history.</p>
+                    <a href="destinations.html" class="btn btn-outline"
+                        style="padding: 0.5rem 1rem; font-size: 0.9rem;">View Gallery</a>
+                </div>
+            </div>
+
+            <!-- Pakistan -->
+            <div class="dest-card hidden">
+                <div class="dest-img-wrapper">
+                    <img src="https://images.pexels.com/photos/35061795/pexels-photo-35061795/free-photo-of-scenic-view-of-passu-cones-in-autumn-pakistan.jpeg?auto=compress&cs=tinysrgb&dpr=1&w=500"
+                        alt="Pakistan">
+                    <div class="dest-rating"><i class="fa-solid fa-star"></i> 4.9</div>
+                </div>
+                <div class="dest-info">
+                    <h3>Pakistan</h3>
+                    <p>Discover untouched natural beauty and majestic mountain ranges.</p>
+                    <a href="destinations.html" class="btn btn-outline"
+                        style="padding: 0.5rem 1rem; font-size: 0.9rem;">View Gallery</a>
+                </div>
+            </div>
+
+            <!-- Europe -->
+            <div class="dest-card hidden">
+                <div class="dest-img-wrapper">
+                    <img src="https://www.princess.com/static/images/global/book/cruise-details/submeta-bg/es-cruise-details-bg-1700.jpg"
+                        alt="Europe">
+                    <div class="dest-rating"><i class="fa-solid fa-star"></i> 4.8</div>
+                </div>
+                <div class="dest-info">
+                    <h3>Europe Explorer</h3>
+                    <p>A multi-country journey through the classic landscapes of Europe.</p>
+                    <a href="destinations.html" class="btn btn-outline"
+                        style="padding: 0.5rem 1rem; font-size: 0.9rem;">View Gallery</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section style="background-color: var(--bg-white);">
+        <div class="text-center hidden">
+            <span class="section-subtitle">Globetrotter Experience</span>
+            <h2>Why Travel With Us</h2>
+        </div>
+
+        <div class="grid" style="text-align: center;">
+            <div class="hidden" style="padding: 2rem;">
+                <i class="fa-solid fa-map-location-dot"
+                    style="font-size: 3rem; color: var(--secondary-color); margin-bottom: 1rem;"></i>
+                <h3>Expert Guides</h3>
+                <p>Our local guides ensure you experience the true culture of every destination.</p>
+            </div>
+            <div class="hidden" style="padding: 2rem; transition-delay: 0.2s;">
+                <i class="fa-solid fa-shield-halved"
+                    style="font-size: 3rem; color: var(--secondary-color); margin-bottom: 1rem;"></i>
+                <h3>Safe Travel</h3>
+                <p>Your safety is our priority with 24/7 support during your entire journey.</p>
+            </div>
+            <div class="hidden" style="padding: 2rem; transition-delay: 0.4s;">
+                <i class="fa-solid fa-wallet"
+                    style="font-size: 3rem; color: var(--secondary-color); margin-bottom: 1rem;"></i>
+                <h3>Best Prices</h3>
+                <p>We guarantee the best premium experience at the most competitive rates.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-col">
+                <a href="#" class="logo" style="margin-bottom: 1rem;">
+                    <i class="fa-solid fa-earth-americas"></i> Globe<span>trotter</span>
+                </a>
+                <p>Your premium travel partner for unforgettable journeys to the world's most beautiful destinations.
+                </p>
+                <div class="social-links">
+                    <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#"><i class="fa-brands fa-youtube"></i></a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h3>Quick Links</h3>
+                <ul class="footer-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="destinations.html">Destinations</a></li>
+                    <li><a href="packages.html">Packages</a></li>
+                    <li><a href="booking.html">Booking</a></li>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>Our Destinations</h3>
+                <ul class="footer-links">
+                    <li><a href="destinations.html">Dubai</a></li>
+                    <li><a href="destinations.html">France</a></li>
+                    <li><a href="destinations.html">Turkey</a></li>
+                    <li><a href="destinations.html">Pakistan</a></li>
+                    <li><a href="destinations.html">Europe Tour</a></li>
+                </ul>
+            </div>
+            <div class="footer-col newsletter">
+                <h3>Newsletter</h3>
+                <p>Subscribe for latest travel news and offers.</p>
+                <form onsubmit="event.preventDefault();">
+                    <input type="email" placeholder="Your email address" required>
+                    <button type="submit">Subscribe</button>
+                </form>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Globetrotter Travel Agency. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>

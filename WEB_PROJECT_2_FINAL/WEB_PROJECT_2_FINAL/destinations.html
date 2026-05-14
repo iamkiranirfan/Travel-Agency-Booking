@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Destinations | Globetrotter</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Header / Navigation -->
+    <header class="scrolled">
+        <nav>
+            <a href="index.html" class="logo">
+                <i class="fa-solid fa-earth-americas"></i> Globe<span>trotter</span>
+            </a>
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="destinations.html" class="active">Destinations</a>
+                <a href="packages.html">Packages</a>
+                <a href="booking.html">Booking</a>
+            </div>
+            <div class="menu-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Page Header -->
+    <div class="page-header">
+        <div>
+            <h1 class="hidden">Explore The World</h1>
+            <p class="hidden" style="transition-delay: 0.2s;">Discover breathtaking sceneries and vibrant cultures.</p>
+        </div>
+    </div>
+
+    <!-- Gallery Section -->
+    <section>
+        <div class="text-center hidden" style="margin-bottom: 3rem;">
+            <span class="section-subtitle">
+                <h4>Our Gallery</h4>
+            </span>
+            <h2>Destination Highlights</h2>
+        </div>
+
+        <div class="gallery-filters hidden">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="dubai">Dubai</button>
+            <button class="filter-btn" data-filter="france">France</button>
+            <button class="filter-btn" data-filter="turkey">Turkey</button>
+            <button class="filter-btn" data-filter="pakistan">Pakistan</button>
+            <button class="filter-btn" data-filter="europe">Europe</button>
+        </div>
+
+        <div class="gallery-grid">
+            <!-- Dubai Gallery -->
+            <div class="gallery-item hidden" data-category="dubai">
+                <img src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?q=80&w=2070&auto=format&fit=crop"
+                    alt="Dubai Cityscape">
+
+                <video class="hover-video"
+                    src="https://assets.mixkit.co/videos/preview/mixkit-aerial-view-of-city-traffic-and-buildings-11-large.mp4"
+                    muted loop playsinline></video>
+                <div class="gallery-overlay">
+                    <h3>Burj Khalifa</h3>
+                    <p>Dubai, UAE</p>
+                    <a href="packages.html?filter=dubai" class="explore-btn">Explore</a>
+                </div>
+            </div>
+            <div class="gallery-item hidden" data-category="dubai">
+                <img src="https://media.cntravellerme.com/photos/651e778d76fee5623a1c6aa4/16:9/w_2560%2Cc_limit/827901014"
+                    alt="Dubai Marina">
+                <video class="hover-video"
+                    src="https://assets.mixkit.co/videos/preview/mixkit-view-of-a-beautiful-city-at-night-4228-large.mp4"
+                    muted loop playsinline></video>
+                <div class="gallery-overlay">
+                    <h3>Dubai Marina</h3>
+                    <p>Dubai, UAE</p>
+                    <a href="packages.html?filter=dubai" class="explore-btn">Explore</a>
+                </div>
+            </div>
+            <div class="gallery-item hidden" data-category="dubai">
+                <img src="https://www.agoda.com/wp-content/uploads/2023/12/Featured-Dubai-Safari-1244x700.jpg"
+                    alt="Dubai Desert">
+                <video class="hover-video"
+                    src="https://assets.mixkit.co/videos/preview/mixkit-sun-setting-over-a-city-skyline-4234-large.mp4"
+                    muted loop playsinline></video>
+                <div class="gallery-overlay">
+                    <h3>Desert Safari</h3>
+                    <p>Dubai, UAE</p>
+                    <a href="packages.html?filter=dubai" class="explore-btn">Explore</a>
+                </div>
+            </div>
+
+            <!-- France Gallery -->
+            <div class="gallery-item hidden" data-category="france">
+                <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?q=80&w=2073&auto=format&fit=crop"
+                    alt="Eiffel Tower">
+                <video class="hover-video"
+                    src="https://assets.mixkit.co/videos/preview/mixkit-sun-setting-over-a-city-skyline-4234-large.mp4"
+                    muted loop playsinline></video>
+                <div class="gallery-overlay">
+                    <h3>Eiffel Tower</h3>
+                    <p>Paris, France</p>
+                    <a href="packages.html?filter=france" class="explore-btn">Explore</a>
+                </div>
+            </div>
+            <div class="gallery-item hidden" data-category="france">
+                <img src="https://images.unsplash.com/photo-1499856871958-5b9627545d1a?q=80&w=2020&auto=format&fit=crop"
+                    alt="Seine River">
+                <video class="hover-video"
+                    src="https://assets.mixkit.co/videos/preview/mixkit-waves-coming-to-the-beach-5016-large.mp4" muted
+                    loop playsinline></video>
+                <div class="gallery-overlay">
+                    <h3>Seine River</h3>
+                    <p>Paris, France</p>
+                    <a href="packages.html?filter=france" class="explore-btn">Explore</a>
+                </div>
+            </div>
+            <div class="gallery-item hidden" data-category="france">
+                <img src="https://media.timeout.com/images/106149380/image.jpg" alt="French Riviera">
+                <video class="hover-video"
+                    src="https://assets.mixkit.co/videos/preview/mixkit-white-sand-beach-and-palm-trees-1564-large.mp4"
+                    muted loop playsinline></video>
+                <div class="gallery-overlay">
+                    <h3>French Riviera</h3>
+                    <p>Nice, France</p>
+                    <a href="packages.html?filter=france" class="explore-btn">Explore</a>
+                </div>
+            </div>
+
+            <!-- Turkey Gallery -->
+            <div class="gallery-item hidden" data-category="turkey">
+                <img src="https://tour.taitung.gov.tw/content/images/static/3-6-15-1.jpg" alt="Cappadocia Balloons">
+                <video class="hover-video"
+                    src="https://assets.mixkit.co/videos/preview/mixkit-time-lapse-of-a-beautiful-sunset-4223-large.mp4"
+                    muted loop playsinline></video>
+                <div class="gallery-overlay">
+                    <h3>Hot Air Balloons</h3>
+                    <p>Cappadocia, Turkey</p>
+                    <a href="packages.html?filter=turkey" class="explore-btn">Explore</a>
+                </div>
+            </div>
+            <div class="gallery-item hidden" data-category="turkey">
+                <img src="https://images.unsplash.com/photo-1541432901042-2d8bd64b4a9b?q=80&w=2070&auto=format&fit=crop"
+                    alt="Istanbul Mosque">
+                <video class="hover-video"
+                    src="https://assets.mixkit.co/videos/preview/mixkit-people-walking-in-a-beautiful-mosque-4467-large.mp4"
+                    muted loop playsinline></video>
+                <div class="gallery-overlay">
+                    <h3>Blue Mosque</h3>
+                    <p>Istanbul, Turkey</p>
+                    <a href="packages.html?filter=turkey" class="explore-btn">Explore</a>
+                </div>
+            </div>
+            <div class="gallery-item hidden" data-category="turkey">
+                <img src="https://www.onenationtravel.com/wp-content/uploads/2026/01/pamukkale-thermal-pools-sunset-turkey-1024x683.webp"
+                    alt="Pamukkale">
+                <video class="hover-video"
+                    src="https://assets.mixkit.co/videos/preview/mixkit-waterfall-in-forest-2213-large.mp4" muted loop
+                    playsinline></video>
+                <div class="gallery-overlay">
+                    <h3>Pamukkale</h3>
+                    <p>Denizli, Turkey</p>
+                    <a href="packages.html?filter=turkey" class="explore-btn">Explore</a>
+                </div>
+            </div>
+
+            <!-- Pakistan Gallery -->
+            <div class="gallery-item hidden" data-category="pakistan">
+                <img src="https://www.penguintravel.com/uploads/news/news_500.jpg" alt="Hunza Valley">
+                <video class="hover-video"
+                    src="https://assets.mixkit.co/videos/preview/mixkit-beautiful-mountains-in-the-distance-4235-large.mp4"
+                    muted loop playsinline></video>
+                <div class="gallery-overlay">
+                    <h3>Hunza Valley</h3>
+                    <p>Gilgit-Baltistan, Pakistan</p>
+                    <a href="packages.html?filter=pakistan" class="explore-btn">Explore</a>
+                </div>
+            </div>
+            <div class="gallery-item hidden" data-category="pakistan">
+                <img src="https://miro.medium.com/1*HduBfv8J4sW-s-Tk7B3ANA.jpeg" alt="Faisal Mosque">
+                <video class="hover-video"
+                    src="https://assets.mixkit.co/videos/preview/mixkit-tree-branches-in-the-breeze-1188-large.mp4"
+                    muted loop playsinline></video>
+                <div class="gallery-overlay">
+                    <h3>Faisal Mosque</h3>
+                    <p>Islamabad, Pakistan</p>
+                    <a href="packages.html?filter=pakistan" class="explore-btn">Explore</a>
+                </div>
+            </div>
+            <div class="gallery-item hidden" data-category="pakistan">
+                <img src="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/15/c6/75/fe/badshahi-masjid-lahore.jpg?w=900&h=-1&s=1"
+                    alt="Badshahi Mosque">
+                <video class="hover-video"
+                    src="https://assets.mixkit.co/videos/preview/mixkit-aerial-view-of-city-traffic-and-buildings-11-large.mp4"
+                    muted loop playsinline></video>
+                <div class="gallery-overlay">
+                    <h3>Badshahi Mosque</h3>
+                    <p>Lahore, Pakistan</p>
+                    <a href="packages.html?filter=pakistan" class="explore-btn">Explore</a>
+                </div>
+            </div>
+
+            <!-- Europe Gallery -->
+            <div class="gallery-item hidden" data-category="europe">
+                <img src="https://media.worldnomads.com/travel-safety/switzerland/lauterbrunnen-valley-switzerland-gettyimages-1024638132.jpg"
+                    alt="Swiss Alps">
+                <video class="hover-video"
+                    src="https://assets.mixkit.co/videos/preview/mixkit-a-beautiful-lake-in-the-mountains-4340-large.mp4"
+                    muted loop playsinline></video>
+                <div class="gallery-overlay">
+                    <h3>Swiss Alps</h3>
+                    <p>Switzerland</p>
+                    <a href="packages.html?filter=europe" class="explore-btn">Explore</a>
+                </div>
+            </div>
+            <div class="gallery-item hidden" data-category="europe">
+                <img src="https://images.unsplash.com/photo-1491557345352-5929e343eb89?q=80&w=2070&auto=format&fit=crop"
+                    alt="Colosseum">
+                <video class="hover-video"
+                    src="https://assets.mixkit.co/videos/preview/mixkit-driving-in-a-city-at-night-1436-large.mp4" muted
+                    loop playsinline></video>
+                <div class="gallery-overlay">
+                    <h3>Colosseum</h3>
+                    <p>Rome, Italy</p>
+                    <a href="packages.html?filter=europe" class="explore-btn">Explore</a>
+                </div>
+            </div>
+            <div class="gallery-item hidden" data-category="europe">
+                <img src="https://images.unsplash.com/photo-1499856871958-5b9627545d1a?q=80&w=2020&auto=format&fit=crop"
+                    alt="Amsterdam Canals">
+                <video class="hover-video"
+                    src="https://assets.mixkit.co/videos/preview/mixkit-flying-over-a-forest-and-a-river-1249-large.mp4"
+                    muted loop playsinline></video>
+                <div class="gallery-overlay">
+                    <h3>City Canals</h3>
+                    <p>Amsterdam, Netherlands</p>
+                    <a href="packages.html?filter=europe" class="explore-btn">Explore</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-col">
+                <a href="#" class="logo" style="margin-bottom: 1rem;">
+                    <i class="fa-solid fa-earth-americas"></i> Globe<span>trotter</span>
+                </a>
+                <p>Your premium travel partner for unforgettable journeys to the world's most beautiful destinations.
+                </p>
+                <div class="social-links">
+                    <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#"><i class="fa-brands fa-youtube"></i></a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h3>Quick Links</h3>
+                <ul class="footer-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="destinations.html">Destinations</a></li>
+                    <li><a href="packages.html">Packages</a></li>
+                    <li><a href="booking.html">Booking</a></li>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>Our Destinations</h3>
+                <ul class="footer-links">
+                    <li><a href="destinations.html">Dubai</a></li>
+                    <li><a href="destinations.html">France</a></li>
+                    <li><a href="destinations.html">Turkey</a></li>
+                    <li><a href="destinations.html">Pakistan</a></li>
+                    <li><a href="destinations.html">Europe Tour</a></li>
+                </ul>
+            </div>
+            <div class="footer-col newsletter">
+                <h3>Newsletter</h3>
+                <p>Subscribe for latest travel news and offers.</p>
+                <form onsubmit="event.preventDefault();">
+                    <input type="email" placeholder="Your email address" required>
+                    <button type="submit">Subscribe</button>
+                </form>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Globetrotter Travel Agency. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>
